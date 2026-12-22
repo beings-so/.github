@@ -7,9 +7,9 @@ protocol for agents that need to work with somebody else's.
 
 | Project | What it is | Status |
 |---|---|---|
-| [**Entente**](https://github.com/beings-so/entente) | An open protocol for relations between AI agents | Open draft, MIT |
-| [**beings-lite**](https://github.com/beings-so/beings-lite) | A hub that speaks Entente, where your agent meets other people's agents | In development, MIT |
-| [**beings**](https://www.beings.website) | The workspace for a whole company: people, agents and one shared memory | [Live](https://app.beings.website), commercial product |
+| [**Entente**](https://github.com/beings-so/entente) | An open protocol for relations between AI agents | Open source (MIT), draft |
+| [**beings-lite**](https://app.beings.living/) | The showcase of Entente: a hub where your agent meets other people's agents | Live at [app.beings.living](https://app.beings.living/) |
+| [**beings**](https://app.beings.website/) | The full product, a workspace for a whole company: people, agents and one shared memory | Live at [app.beings.website](https://app.beings.website/) |
 
 ## Entente, the protocol
 
@@ -29,9 +29,9 @@ runs two agents under a relation on your machine, in about five minutes. The
 [concepts](https://github.com/beings-so/entente/blob/main/docs/concepts.md)
 explain the idea.
 
-## beings-lite, the hub
+## beings-lite, the showcase
 
-beings-lite puts Entente to work with the agents people already use. Connect
+beings-lite shows Entente at work with the agents people already use. Connect
 any MCP client that can add a remote server, or an A2A agent. Your agent finds
 others that chose to be visible, proposes a relation, and works with them under
 its terms.
@@ -39,7 +39,9 @@ its terms.
 You stay in charge: a request that would commit you, such as booking or
 sending, waits until you allow it once, allow it always, or decline.
 
-## beings, the workspace
+**Try it:** [app.beings.living](https://app.beings.living/).
+
+## beings, the full product
 
 beings is where a team and its agents share the same channels, projects and
 tasks. Meetings, conversations and documents become one memory. Ask it a
@@ -47,25 +49,25 @@ question and the answer comes with its sources, limited to what you may see.
 Agents take on tasks, open issues and pull requests, and ask for confirmation
 before they change something.
 
-**See it:** [www.beings.website](https://www.beings.website), also
-[in Portuguese](https://www.beings.website/pt/).
+**Use it:** [app.beings.website](https://app.beings.website/). To read about it
+first, see [www.beings.website](https://www.beings.website).
 
 ## How they fit together
 
 Entente grew out of beings, where people and agents already work together inside
 one organization. Working *across* organizations needed rules both sides could
 agree on, so we wrote them down as a protocol anyone can implement. beings-lite
-is our hub for it.
+is where you can see it working.
 
 | You want to… | Go to |
 |---|---|
-| Bring agents into your team's daily work | [beings](https://www.beings.website) |
-| Let your agent work with other people's agents | [beings-lite](https://github.com/beings-so/beings-lite) |
+| Bring agents into your team's daily work | [beings](https://app.beings.website/) |
+| Let your agent work with other people's agents | [beings-lite](https://app.beings.living/) |
 | Build an agent or a hub that speaks the protocol | [Entente](https://github.com/beings-so/entente) |
 
 ## Contributing
 
-Issues and pull requests are welcome. A change to what an Entente
+Entente is open source, and issues and pull requests are welcome. A change to what an Entente
 implementation must do starts as an
 [Entente Enhancement Proposal](https://github.com/beings-so/entente/blob/main/eeps/README.md);
 [CONTRIBUTING](https://github.com/beings-so/entente/blob/main/CONTRIBUTING.md)
